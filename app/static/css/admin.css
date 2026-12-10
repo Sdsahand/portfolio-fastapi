@@ -1,0 +1,102 @@
+/* Admin panel – extends style.css (tokens, buttons, form) */
+
+.admin-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 40px 0 24px;
+}
+
+.admin-head h1 {
+  font-size: 28px;
+  font-weight: 900;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.admin-actions .btn {
+  padding: 6px 18px;
+  font-size: 14px;
+}
+
+.admin-count {
+  margin-bottom: 16px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.msg-list {
+  display: grid;
+  gap: 14px;
+  padding-bottom: 64px;
+}
+
+.msg {
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.msg-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px 16px;
+  margin-bottom: 8px;
+}
+
+.msg-name {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.msg-date {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.msg-email {
+  direction: ltr;
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+}
+
+.msg-body {
+  margin: 10px 0 14px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.msg-footer {
+  display: flex;
+  gap: 10px;
+}
+
+.msg-footer .btn {
+  padding: 4px 16px;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.btn--danger {
+  color: #d64545;
+  border-color: rgba(214, 69, 69, 0.5);
+}
+
+.admin-empty {
+  padding: 48px 0;
+  color: var(--muted);
+  text-align: center;
+}
+
+[hidden] {
+  display: none !important;
+}
