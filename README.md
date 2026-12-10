@@ -4,9 +4,6 @@
 
 یک سایت رزومه فارسی (راست‌به‌چپ) با طراحی مدرن، انیمیشن و دکمه‌های شیشه‌ای، همراه با یک بک‌اند واقعی که با **FastAPI** نوشته شده است. فرم تماس سایت پیام‌ها را اعتبارسنجی می‌کند، در دیتابیس ذخیره می‌کند و در صورت تنظیم SMTP برایتان ایمیل می‌فرستد.
 
-🌐 **نسخه زنده (استاتیک):** [sdsahand.github.io/portfolio-static](https://sdsahand.github.io/portfolio-static/)
-📦 **کد نسخه استاتیک:** [portfolio-static](https://github.com/Sdsahand/portfolio-static)
-
 ## امکانات
 
 - صفحه رزومه ریسپانسیو با حالت روشن و تیره (هماهنگ با تنظیمات دستگاه)
@@ -163,7 +160,7 @@ http://127.0.0.1:8000/admin
 
 > ⚠️ اگر `.env` می‌سازید، هرگز آن را در گیت‌هاب قرار ندهید. این فایل در `.gitignore` هست.
 
-## دیپلوی روی Render
+## دیپلوی روی Render (اختیاری)
 
 1. ریپو را به حساب Render وصل کنید و یک **Web Service** جدید بسازید.
 2. Build Command: `pip install -r requirements.txt`
@@ -183,5 +180,13 @@ http://127.0.0.1:8000/admin
 ## مجوز
 
 این پروژه تحت مجوز [MIT](LICENSE) منتشر شده است. می‌توانید از آن به‌عنوان قالب استفاده کنید.
+
+## نسخه زنده
+
+این نسخه بک‌اند دارد و برای اجرا به یک سرور نیاز دارد، به همین دلیل آنلاین منتشر نشده است. برای دیدن ظاهر و انیمیشن‌های سایت، **نسخه استاتیک** (بدون بک‌اند و فرم تماس) آنلاین است:
+
+🌐 **[sdsahand.github.io/portfolio-static](https://sdsahand.github.io/portfolio-static/)**
+
+📦 کد نسخه استاتیک: [github.com/Sdsahand/portfolio-static](https://github.com/Sdsahand/portfolio-static)
 
 </div>
